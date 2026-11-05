@@ -1,0 +1,25 @@
+[2026-11-05 10:51:14] 210.jpg
+Опис: The building is made from concrete and has a large, rectangular shape.
+TTS-модель: suno/bark-small
+Аудіо: output\210_description.wav
+
+[2026-11-05 10:51:34] Diamond-Lake-JL.jpg
+Опис: A large lake surrounded by trees in the middle of a mountain range.
+TTS-модель: suno/bark-small
+Аудіо: output\Diamond-Lake-JL_description.wav
+
+[2026-11-05 10:52:36] feb09_d04.png
+Опис: A wolf walking through the snow covered ground.
+TTS-модель: suno/bark-small
+Аудіо: output\feb09_d04_description.wav
+
+[2026-11-05 10:52:45] images.jpg
+Опис: A tool kit in a blue case.
+TTS-модель: suno/bark-small
+Аудіо: output\images_description.wav
+
+[2026-11-05 10:52:58] picX.png
+Опис: A view of a car driving down a road.
+TTS-модель: suno/bark-small
+Аудіо: output\picX_description.wav
+
