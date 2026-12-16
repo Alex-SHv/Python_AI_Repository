@@ -1,0 +1,12 @@
+[project]
+name = "stock-server"
+version = "2.0.0"
+description = "Stock Predictor: REST API прогнозирования цен акций"
+requires-python = ">=3.10"
+dynamic = ["dependencies"]
+
+[tool.setuptools.dynamic]
+dependencies = { file = ["requirements.txt"] }
+
+[tool.setuptools.packages.find]
+include = ["stock_server*"]

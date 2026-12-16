@@ -1,0 +1,8 @@
+fastapi>=0.115
+uvicorn>=0.30
+pydantic>=2.7
+pandas>=2.2
+numpy>=1.26
+yfinance>=0.2.50
+pandas-market-calendars>=5.0
+SQLAlchemy>=2.0
